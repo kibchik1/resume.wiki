@@ -1,0 +1,11 @@
+**## The Foundation aims at the following goals:**
+-  fight against poverty by incorporating investments for the promotion of educational, cultural, economic and other kinds of the Foundation activities;  
+-  enhance of children’s environmental compatibility;
+-  harmonizing relations between people and the environment;
+-  support of creative youth, arrangement and execution of creative events;
+-  study on, and strengthening of linguistic traditions of the community; 
+-  implementation of innovational technologies by means of Theory of Inventive Problem Solving (TRIZ) into various spheres of human’s activity;
+-  implementation of community hygiene; 
+-  prognostication on the perspectives;    
+-  facilitation of the Foundation members’ interests implementation; 
+-  establishment of fruitful partnerships with civil societies, business groups and government organizations of Ukrainian and other countries.
